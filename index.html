@@ -3,133 +3,99 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Plummy AI</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plummy AI Character Studio</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{
-font-family:Arial,sans-serif;
-background:#fff5fa;
-color:#411b39;
-}
-header{
-background:linear-gradient(135deg,#f6c5df,#8b3d78);
-color:white;
-padding:25px 7%;
-display:flex;
-justify-content:space-between;
-align-items:center;
-flex-wrap:wrap;
-}
-.logo{font-size:28px;font-weight:bold}
-nav a{
-color:white;text-decoration:none;
-margin-left:18px;font-weight:bold;
-}
-.hero{
-text-align:center;
-padding:85px 20px;
-background:linear-gradient(180deg,#fce3f1,#fff5fa);
-}
-.hero h1{font-size:48px;margin-bottom:20px}
-.hero p{font-size:18px;max-width:600px;margin:0 auto 28px;line-height:1.6}
-.btn{
-display:inline-block;
-background:#84366f;color:white;
-padding:15px 28px;
-border-radius:30px;
-text-decoration:none;font-weight:bold;
-border:none;cursor:pointer;
-}
-.section{padding:55px 7%;text-align:center}
-.section h2{font-size:32px;margin-bottom:15px}
-.section p{line-height:1.6}
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:20px;margin-top:30px;
-}
-.card{
-background:white;
-padding:28px;
-border-radius:20px;
-box-shadow:0 5px 20px #e8c8dc55;
-}
-.card h3{margin-bottom:12px;color:#8b3d78}
-.card .emoji{font-size:40px;margin-bottom:15px}
-footer{
-text-align:center;padding:25px;
-background:#84366f;color:white;
-}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#fff2f8;color:#421b39}
+header{padding:24px;text-align:center;background:linear-gradient(135deg,#f5c4df,#773366);color:white}
+header h1{margin:0;font-size:30px}
+main{max-width:850px;margin:auto;padding:18px}
+.card{background:white;padding:20px;border-radius:20px;margin-bottom:18px;box-shadow:0 4px 15px #dcbad055}
+h2{color:#8b3978}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+label{display:block;font-weight:bold;margin:12px 0 6px}
+select,input,textarea{width:100%;padding:12px;border:1px solid #e4bfd9;border-radius:10px;background:#fff9fc;font-size:15px}
+textarea{min-height:180px}
+button{padding:13px 18px;margin:6px 3px;border:0;border-radius:25px;background:#84366f;color:white;font-weight:bold}
+.secondary{background:#f3d5e9;color:#6c285b}
 </style>
 </head>
-
 <body>
-
 <header>
-<div class="logo">🍇 Plummy AI</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#tools">AI Tools</a>
-<a href="#about">About</a>
-</nav>
+<h1>🍇 Plummy AI</h1>
+<p>Elite Character Creation Studio</p>
 </header>
-
-<section class="hero" id="home">
-<h1>Your Imagination.<br>Your AI Studio.</h1>
-<p>
-Create stunning AI characters, realistic visuals,
-fashion concepts and creative content with Plummy AI.
-Your creativity deserves its own studio.
-</p>
-<a href="#tools" class="btn">Explore AI Studio ✨</a>
-</section>
-
-<section class="section" id="tools">
-<h2>Explore Your Creative Studio</h2>
-<p>Choose your next creation.</p>
-
-<div class="cards">
-
+<main>
 <div class="card">
-<div class="emoji">👑</div>
-<h3>Character Studio</h3>
-<p>Create your own realistic AI characters and unique identities.</p>
+<h2>✨ Create Your AI Character</h2>
+<div class="grid">
+<div><label>Visual Style</label><select id="style">
+<option>Photorealistic</option><option>Luxury 3D</option><option>Anime</option><option>Realistic digital art</option></select></div>
+<div><label>Skin Tone</label><select id="skin">
+<option>Rich caramel brown skin</option><option>Deep ebony skin</option><option>Warm chocolate skin</option><option>Golden brown skin</option><option>Light honey skin</option><option>Fair skin</option></select></div>
+<div><label>Face</label><select id="face">
+<option>Beautiful symmetrical face with soft features</option><option>Oval face and defined cheekbones</option><option>Round face with full cheeks</option><option>Heart-shaped face</option></select></div>
+<div><label>Eyes</label><select id="eyes">
+<option>Expressive dark brown eyes</option><option>Hazel eyes</option><option>Light brown eyes</option><option>Green eyes</option></select></div>
+<div><label>Hair</label><select id="hair">
+<option>Long silky black hair</option><option>Long curly hair</option><option>Body wave hairstyle</option><option>Sleek high ponytail</option><option>Shoulder-length bob</option><option>Long knotless braids</option></select></div>
+<div><label>Body Type</label><select id="body">
+<option>Curvy feminine figure</option><option>Petite figure</option><option>Tall slim figure</option><option>Athletic figure</option><option>Full-figured body</option></select></div>
+<div><label>Outfit</label><select id="outfit">
+<option>Luxury designer outfit</option><option>Elegant fitted dress</option><option>Casual streetwear</option><option>Soft pink luxury outfit</option><option>Professional business outfit</option></select></div>
+<div><label>Makeup</label><select id="makeup">
+<option>Soft glam makeup</option><option>Natural makeup</option><option>Full glam glossy lips</option><option>Clean girl makeup</option></select></div>
+<div><label>Lighting</label><select id="light">
+<option>Soft studio lighting</option><option>Golden hour lighting</option><option>Cinematic lighting</option><option>Natural daylight</option></select></div>
+<div><label>Background</label><select id="background">
+<option>Luxury studio</option><option>Modern luxury apartment</option><option>Soft pink studio</option><option>Luxury hotel interior</option><option>Clean white background</option></select></div>
+<div><label>Camera</label><select id="camera">
+<option>Full body portrait</option><option>Waist-up portrait</option><option>Close-up beauty portrait</option><option>Three-quarter portrait</option></select></div>
+<div><label>Aspect Ratio</label><select id="ratio">
+<option>9:16 vertical</option><option>1:1 square</option><option>16:9 landscape</option><option>4:5 portrait</option></select></div>
 </div>
-
+<label>Extra Details</label>
+<input id="custom" placeholder="Jewelry, nails, pose, accessories...">
+<br><br>
+<button onclick="generate()">✨ Generate Prompt</button>
+<button class="secondary" onclick="randomize()">🎲 Randomize</button>
+<button class="secondary" onclick="resetStudio()">↺ Reset</button>
+</div>
 <div class="card">
-<div class="emoji">💄</div>
-<h3>Beauty & UGC</h3>
-<p>Design beauty content, skincare concepts and product visuals.</p>
+<h2>💎 Your Character Prompt</h2>
+<textarea id="prompt" placeholder="Your prompt will appear here..."></textarea>
+<button onclick="copyPrompt()">📋 Copy Prompt</button>
 </div>
-
-<div class="card">
-<div class="emoji">👗</div>
-<h3>Fashion Studio</h3>
-<p>Explore outfits, luxury looks and fashion inspiration.</p>
-</div>
-
-<div class="card">
-<div class="emoji">🎬</div>
-<h3>Creative Studio</h3>
-<p>Build creative concepts for videos and social media.</p>
-</div>
-
-</div>
-</section>
-
-<section class="section" id="about">
-<h2>Welcome to Plummy AI</h2>
-<p>
-A creative space built for imagination, style and digital storytelling.
-</p>
-</section>
-
-<footer>
-Made with 💗 by Plummy AI
-</footer>
-
+</main>
+<script>
+function generate(){
+const g=id=>document.getElementById(id).value;
+document.getElementById("prompt").value=
+"Create a "+g("style")+" character portrait. "+
+"Appearance: "+g("skin")+", "+g("face")+", "+g("eyes")+", "+g("hair")+", "+g("body")+". "+
+"Outfit: "+g("outfit")+". Makeup: "+g("makeup")+". "+
+"Lighting: "+g("light")+". Background: "+g("background")+". "+
+"Camera framing: "+g("camera")+". Aspect ratio: "+g("ratio")+". "+
+"Extra details: "+g("custom")+". "+
+"High detail, realistic skin texture, beautiful facial details, professional photography, consistent character identity.";
+}
+function randomize(){
+document.querySelectorAll("select").forEach(e=>e.selectedIndex=Math.floor(Math.random()*e.options.length));
+generate();
+}
+function resetStudio(){
+document.querySelectorAll("select").forEach(e=>e.selectedIndex=0);
+document.getElementById("custom").value="";
+document.getElementById("prompt").value="";
+}
+function copyPrompt(){
+const p=document.getElementById("prompt");
+if(!p.value)generate();
+p.select();
+document.execCommand("copy");
+alert("Prompt copied! 💗");
+}
+</script>
 </body>
 </html>
-
